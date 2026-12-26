@@ -1,0 +1,90 @@
+{
+  "brandLogo": "media/favicon.svg",
+  "home": {
+    "headline": "This is KuwuK",
+    "tagline": "Mobile and web games built sharp, fast, and with zero dead weight."
+  },
+  "projectsHeading": "KuWorks",
+  "projectsStats": [
+    {
+      "value": 2,
+      "label": "Games Released"
+    },
+    {
+      "value": 12500,
+      "label": "Total Players Who Have Played"
+    },
+    {
+      "value": 64,
+      "label": "Countries Reached"
+    }
+  ],
+  "projects": [
+    {
+      "id": "ione",
+      "title": "IONE",
+      "description": "A portrait arcade puzzle game: rotate a ring of color stacks, line up neighbors, and clear them before the board fills.",
+      "image": "media/project-ione.webp",
+      "video": "media/preview-ione.mp4",
+      "alt": "IONE Cover",
+      "url": "https://playgama.ai/play/cfmmkmsmc7n5xu/"
+    },
+    {
+      "id": "jumblok",
+      "title": "JUMBLOK",
+      "description": "JUMBLOK is a fast, tactile physics-puzzle arcade game where every tap triggers a chain reaction. A rising tower of wooden crates, heavy iron-weighted stones, fragile terracotta bricks, and volatile bombs pushes steadily toward the danger line, and only smart collapses will keep you alive.",
+      "image": "media/project-jumblok.webp",
+      "video": "media/preview-jumblock.mp4",
+      "alt": "Jumblok Cover",
+      "url": "https://playgama.ai/play/hf2uk42eghd3ge"
+    }
+  ],
+  "aboutHeading": "Under the Fur",
+  "aboutTimeline": [
+    {
+      "id": "start",
+      "date": "2026",
+      "datetime": "2026-12-20",
+      "title": "The kitten is born.",
+      "body": "Two founders, no office, and a shared vision. Working from home and often forgetting to eat, they turned a bold idea into a promise, and that promise became Kuwuk.",
+      "video": "media/logo-construction.webm",
+      "alt": "Close-up of a 3D viewport showing a leopard cat quad-mesh wireframe with cyan rigging controls"
+    },
+    {
+      "id": "claws",
+      "date": "2026",
+      "datetime": "2026-12-24",
+      "title": "The claws emerge.",
+      "body": "After weeks of iteration, discarded prototypes and relentless refinement, our first two games, IONE and JUMBLOK, launched on Christmas Eve.",
+      "video": "media/tumblok_making_of.webm",
+      "alt": "Close-up of a 3D viewport showing a leopard cat quad-mesh wireframe with cyan rigging controls"
+    }
+  ],
+  "footer": {
+    "statement": "Got an idea with claws? Pitch it to us.",
+    "email": "hello@kuwuk.it",
+    "phone": "",
+    "address": "",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://instagram.com/kuwukstudio"
+      },
+      {
+        "label": "TikTok",
+        "href": "https://tiktok.com/@kuwukstudio"
+      },
+      {
+        "label": "X",
+        "href": "https://x.com/KuwukStudio"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@KuwukStudio"
+      }
+    ],
+    "privacyLabel": "Privacy Policy",
+    "privacyHref": "/privacy.html",
+    "copyrightHolder": "KuwuK"
+  }
+}
